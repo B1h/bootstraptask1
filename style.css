@@ -1,0 +1,49 @@
+.container-fluid img{
+    width: 50px;
+    height: 50px;
+}
+.container-fluid .navbar-brand{
+    color: blueviolet;
+    font-weight: 700;
+}
+.enquire .btn{
+    color: white;
+    background-color: blueviolet;
+}
+.book .btn{
+    color: white;
+    background-color: blueviolet;
+}
+
+#home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:12%;
+}
+#btn {
+    border-radius: 5px;
+    background-color: blueviolet;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+
+}
+#home-name{
+    color: blueviolet;
+}
+.homesub{
+    font-size: 38px;
+}
+#institute{
+    display: block;
+    margin-bottom: 20px;
+}
+.footer-span{
+    display: block;
+}
+#footer{
+  display: flex;
+    justify-content: center;
+    align-items: center;  
+}
